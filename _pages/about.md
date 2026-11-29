@@ -188,17 +188,6 @@ redirect_from:
 .paper-box-image.patent-figure.protected-figure {
   background: transparent !important;
 }
-.paper-box.patent-text-card {
-  display: block !important;
-  padding: 18px 22px;
-}
-.paper-box.patent-text-card .paper-box-text {
-  flex: none !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
 .paper-box.compact-info-card {
   display: block !important;
   margin-bottom: 12px;
@@ -665,16 +654,17 @@ body.protected-image-open {
     <div class="exp-details">
       <div class="exp-header">
         <p class="exp-desc" style="margin: 0;"><em>Bachelor of Engineering (B.Eng.) in Architecture</em></p>
-        <span class="exp-time">September 2022 – Present</span>
+        <span class="exp-time">September 2022 – June 2027 (Expected)</span>
       </div>
-      <p class="exp-desc score-line">Weighted average score: 81.03</p>
+      <p class="exp-desc score-line">Weighted average score: 81.03/100 (Last two years: 83.41/100)</p>
+      <p class="exp-desc score-line">IELTS Academic: Overall 7.0 (All bands ≥ 6.0)</p>
     </div>
   </div>
 </div>
 
 
 # 📝 Publications {#publications}
-<p class="section-image-note">(Please click on any image to view a larger version.)</p>
+<p class="section-image-note">(Please click on any image to view a larger version.) * Corresponding author.</p>
 
 <div class='paper-box featured-paper publication-paper aligned-paper'>
   <div class='paper-box-image'>
@@ -683,7 +673,7 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">Tailoring the performance of NaOH-activated phosphogypsum-GGBS-steel slag composites: Unraveling enhancement mechanisms through composition-property relationships<span class="featured-work"><span class="featured-work-icon">&#9733;</span><span>Featured Work</span></span></div>
-    <div class="authors"><strong>Y. Wu</strong>, Z. Zheng, X. Wang, X. Li, G. Peng, Z. Liu, B. Hu, S. Zhu, J. Huang, X. Qin</div>
+    <div class="authors"><strong>Y. Wu</strong>, Z. Zheng, X. Wang, X. Li, G. Peng, Z. Liu, B. Hu, S. Zhu, J. Huang, X. Qin<sup>*</sup></div>
     <div class="venue"><em><strong>Sustainable Materials and Technologies</strong>, 48 (2026) e02016</em> <a class="article-link" href="https://doi.org/10.1016/j.susmat.2026.e02016" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(SCIE, JCR Q1, IF = 9.7)</strong></p>
   </div>
@@ -696,7 +686,7 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">In-situ generation of nanoscale calcite and monohydrocalcite via low-L/S-ratio aqueous carbonation of alkali-activated steel slag under mild conditions for enhanced PG-GGBS cementitious materials<span class="featured-work"><span class="featured-work-icon">&#9733;</span><span>Featured Work</span></span></div>
-    <div class="authors"><strong>Y. Wu</strong>, S. Zhu, Z. Liu, B. Hu, R. Luo, X. Qin</div>
+    <div class="authors"><strong>Y. Wu</strong>, S. Zhu, Z. Liu, B. Hu, R. Luo, X. Qin<sup>*</sup></div>
     <div class="venue"><em><strong>Construction and Building Materials</strong>, 537 (2026) 147169</em> <a class="article-link" href="https://doi.org/10.1016/j.conbuildmat.2026.147169" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(SCIE, JCR Q1, IF = 8.9)</strong></p>
   </div>
@@ -709,7 +699,7 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">Water resistance degradation and sulfate leaching behavior in phosphogypsum-based composite concrete: Simulation, mechanisms and coupling effects</div>
-    <div class="authors">X. Wang, X. Qin, S. Zhu, G. Peng, <strong>Y. Wu</strong>, Z. Liu, B. Hu, J. Huang</div>
+    <div class="authors">X. Wang, X. Qin<sup>*</sup>, S. Zhu, G. Peng, <strong>Y. Wu</strong>, Z. Liu, B. Hu, J. Huang</div>
     <div class="venue"><em><strong>Journal of Environmental Management</strong>, 405 (2026) 129753</em> <a class="article-link" href="https://doi.org/10.1016/j.jenvman.2026.129753" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(SCIE, JCR Q1, IF = 9.2)</strong></p>
   </div>
@@ -722,7 +712,7 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">Gel transformation promoted by Al-Na modification enhances the water resistance of phosphogypsum-based all solid waste cementitious materials</div>
-    <div class="authors">G. Peng, S. Zhu, X. Wang, J. Zhang, <strong>Y. Wu</strong>, Z. Liu, B. Hu, X. Qin</div>
+    <div class="authors">G. Peng, S. Zhu, X. Wang, J. Zhang, <strong>Y. Wu</strong>, Z. Liu, B. Hu, X. Qin<sup>*</sup></div>
     <div class="venue"><em><strong>Construction and Building Materials</strong>, 535 (2026) 146819</em> <a class="article-link" href="https://doi.org/10.1016/j.conbuildmat.2026.146819" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(SCIE, JCR Q1, IF = 8.9)</strong></p>
   </div>
@@ -735,7 +725,7 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">Recycling phosphogypsum through two-stage calcination modification: development of high-performance all-solid-waste cementitious materials</div>
-    <div class="authors">G. Peng, X. Qin, S. Zhu, X. Wang, J. Zhang, <strong>Y. Wu</strong>, Z. Liu, B. Hu &amp; Jin Huang</div>
+    <div class="authors">G. Peng, X. Qin<sup>*</sup>, S. Zhu, X. Wang, J. Zhang, <strong>Y. Wu</strong>, Z. Liu, B. Hu, J. Huang</div>
     <div class="venue"><em><strong>Journal of Material Cycles and Waste Management</strong>, 28 (2026) 445–464</em> <a class="article-link" href="https://doi.org/10.1007/s10163-025-02425-y" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(SCIE, JCR Q2, IF = 3.8)</strong></p>
   </div>
@@ -748,22 +738,17 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <div class="title">Performance optimization and environmental benefits of nanosilica-modified phosphogypsum-based composite concrete</div>
-    <div class="authors">X. Wang, X. Qin, J. Zhang, G. Peng, S. Chen, <strong>Y. Wu</strong>, B. Hu, Z. Liu</div>
+    <div class="authors">X. Wang, X. Qin<sup>*</sup>, J. Zhang, G. Peng, S. Chen, <strong>Y. Wu</strong>, B. Hu, Z. Liu</div>
     <div class="venue"><em><strong>Science Technology and Engineering</strong>, 26 (2026) 8483&ndash;8492</em> <a class="article-link" href="http://www.stae.com.cn/jsygc/article/abstract/2507214" target="_blank" rel="noopener noreferrer">[Article Link]</a></div>
     <p class="desc"><strong>(EI Compendex)</strong></p>
   </div>
 </div>
 
-<div class='paper-box publication-paper aligned-paper'>
-  <div class='paper-box-image'>
-    <div class='badge'>JCR Q1</div>
-    <img src="{{ '/personal_image/ACS-Zhang-preview.jpg' | relative_url }}" data-full-src="{{ '/personal_image/ACS-Zhang.jpg' | relative_url }}" alt="ACS Applied Materials & Interfaces revised publication image">
-  </div>
+<div class='paper-box publication-paper compact-info-card'>
   <div class='paper-box-text'>
     <div class="title">CO<sub>2</sub> Mineralization pathways in phosphogypsum-based cementitious materials: Carbon sequestration and mechanical enhancement</div>
-    <div class="authors">J. Zhang, S. Zhu, G. Peng, X. Wang, <strong>Y. Wu</strong>, X. Qin</div>
-    <div class="venue"><em><strong>ACS Applied Materials & Interfaces</strong></em></div>
-    <p class="desc"><strong>(SCIE, JCR Q1, IF = 7.8) (In Review)</strong></p>
+    <div class="authors">J. Zhang, S. Zhu, G. Peng, X. Wang, <strong>Y. Wu</strong>, X. Qin<sup>*</sup></div>
+    <p class="desc"><strong>(In Preparation)</strong></p>
   </div>
 </div>
 
@@ -772,13 +757,52 @@ body.protected-image-open {
 
 <div class='paper-box aligned-paper'>
   <div class='paper-box-image patent-figure'>
+    <img class="patent-image" src="{{ '/personal_image/CN122897616A-preview.png' | relative_url }}" data-full-src="{{ '/personal_image/CN122897616A.png' | relative_url }}" alt="Notice of entry into substantive examination for 202610809441.9">
+  </div>
+  <div class='paper-box-text'>
+    <span class="patent-inline-badge">Invention Patent</span>
+    <div class="title">Carbonated steel slag-phosphogypsum-GGBS cementitious material and preparation method thereof</div>
+    <div class="authors"><strong>Y. Wu</strong>, X. Qin, Z. Liu, R. Luo, S. Zhu, J. Liu, H. Liu, B. Hu, H. Xia, Z. Chen, F. Cao</div>
+    <div class="venue"><em><strong>CN122897616A</strong>, 2026</em></div>
+    <p class="desc">China Invention Patent. Status: Published.</p>
+  </div>
+</div>
+
+<div class='paper-box aligned-paper'>
+  <div class='paper-box-image patent-figure'>
     <img class="patent-image" src="{{ '/personal_image/CN120590137A.jpg' | relative_url }}" data-full-src="{{ '/personal_image/CN120590137A.jpg' | relative_url }}" alt="Full-solid waste phosphogypsum cementitious material patent image">
   </div>
   <div class='paper-box-text'>
     <span class="patent-inline-badge">Invention Patent</span>
     <div class="title">Full solid waste water-hardening cementitious material based on phosphogypsum and its preparation method and application</div>
-    <div class="authors">X. Wang, X. Qin, Z. Zheng, <strong>Y. Wu</strong>, X. Li, G. Peng, Z. Liu, B. Hu, S. Zhu, J. Huang</div>
+    <div class="authors">X. Wang, X. Qin, Z. Zheng, <strong>Y. Wu</strong>, X. Li, Z. Liu, B. Hu, J. Liu, S. Zhu</div>
     <div class="venue"><em><strong>CN120590137A</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN120590137A/en?oq=CN120590137A" target="_blank" rel="noopener noreferrer">[Patent Link]</a></div>
+    <p class="desc">China Invention Patent. Status: Published.</p>
+  </div>
+</div>
+
+<div class='paper-box aligned-paper'>
+  <div class='paper-box-image patent-figure'>
+    <img class="patent-image" src="{{ '/personal_image/CN122899098A-preview.png' | relative_url }}" data-full-src="{{ '/personal_image/CN122899098A.png' | relative_url }}" alt="Notice of entry into substantive examination for 202610809438.7">
+  </div>
+  <div class='paper-box-text'>
+    <span class="patent-inline-badge">Invention Patent</span>
+    <div class="title">Full depth phosphogypsum based multi-source solid-waste composite roadbed and pavement structure</div>
+    <div class="authors">X. Qin, R. Luo, Z. Liu, S. Zhu, Z. Zhang, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
+    <div class="venue"><em><strong>CN122899098A</strong>, 2026</em></div>
+    <p class="desc">China Invention Patent. Status: Published.</p>
+  </div>
+</div>
+
+<div class='paper-box aligned-paper'>
+  <div class='paper-box-image patent-figure'>
+    <img class="patent-image" src="{{ '/personal_image/CN122748948A-preview.png' | relative_url }}" data-full-src="{{ '/personal_image/CN122748948A.png' | relative_url }}" alt="Notice of entry into substantive examination for 202610809442.3">
+  </div>
+  <div class='paper-box-text'>
+    <span class="patent-inline-badge">Invention Patent</span>
+    <div class="title">CO<sub>2</sub>-mineralized reinforced phosphogypsum-slag-steel slag cementing material and preparation method thereof</div>
+    <div class="authors">X. Qin, Z. Liu, J. Zhang, S. Zhu, J. Liu, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
+    <div class="venue"><em><strong>CN122748948A</strong>, 2026</em></div>
     <p class="desc">China Invention Patent. Status: Published.</p>
   </div>
 </div>
@@ -791,38 +815,8 @@ body.protected-image-open {
     <span class="patent-inline-badge">Utility model Patent</span>
     <div class="title">Venetian blind and adjusting mechanism</div>
     <div class="authors">H. Chen, Z. Li, <strong>Y. Wu</strong>, J. Han, Z. Tang, Y. Wang, C. Li</div>
-    <div class="venue"><em><strong>CN223190347U</strong>, 2024</em> <a class="article-link" href="https://patents.google.com/patent/CN223190347U/en?oq=CN223190347U" target="_blank" rel="noopener noreferrer">[Patent Link]</a></div>
+    <div class="venue"><em><strong>CN223190347U</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN223190347U/en?oq=CN223190347U" target="_blank" rel="noopener noreferrer">[Patent Link]</a></div>
     <p class="desc">China Utility model Patent. Status: Granted.</p>
-  </div>
-</div>
-
-<div class='paper-box aligned-paper patent-text-card'>
-  <div class='paper-box-text'>
-    <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">Carbonated steel slag-phosphogypsum-GGBS cementitious material and preparation method thereof</div>
-    <div class="authors"><strong>Y. Wu</strong>, X. Qin, Z. Liu, R. Luo, S. Zhu, J. Liu, H. Liu, B. Hu, H. Xia, Z. Chen, F. Cao</div>
-    <div class="venue"><em><strong>Application No. 2026108094419</strong>, 2026</em></div>
-    <p class="desc">China Invention Patent. Status: Filed.</p>
-  </div>
-</div>
-
-<div class='paper-box aligned-paper patent-text-card'>
-  <div class='paper-box-text'>
-    <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">Full depth phosphogypsum based multi-source solid-waste composite roadbed and pavement structure</div>
-    <div class="authors">X. Qin, R. Luo, Z. Liu, S. Zhu, Z. Zhang, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
-    <div class="venue"><em><strong>Application No. 2026108094387</strong>, 2026</em></div>
-    <p class="desc">China Invention Patent. Status: Filed.</p>
-  </div>
-</div>
-
-<div class='paper-box aligned-paper patent-text-card'>
-  <div class='paper-box-text'>
-    <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">CO<sub>2</sub> mineralization-enhanced phosphogypsum-GGBS-steel slag cementitious material and preparation method thereof</div>
-    <div class="authors">X. Qin, Z. Liu, J. Zhang, S. Zhu, J. Liu, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
-    <div class="venue"><em><strong>Application No. 2026108094423</strong>, 2026</em></div>
-    <p class="desc">China Invention Patent. Status: Filed.</p>
   </div>
 </div>
 
@@ -922,12 +916,12 @@ body.protected-image-open {
   </div>
 </div>
 
-# 🏆 Honors & Awards {#honors-awards}
+# 🏆 Honors and Awards {#honors-awards}
 
 <div class="awards-list">
   <div class="award-row">
     <div class="award-year">2025</div>
-    <div class="award-title">Academic merit scholarship, Wuhan polytechnic university.</div>
+    <div class="award-title">Academic merit scholarship, Wuhan Polytechnic University</div>
     <div class="award-result">Third Class</div>
   </div>
 
@@ -955,5 +949,3 @@ body.protected-image-open {
     <div class="award-result">Bronze Award</div>
   </div>
 </div>
-
-# 💬 Others {#services}
