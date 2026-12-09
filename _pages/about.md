@@ -376,11 +376,22 @@ body.protected-image-open {
 .peer-review-title {
   font-weight: 600;
   font-size: 1.06em;
+}
+.paper-box-text .title,
+.peer-review-title,
+.peer-review-metrics,
+.page__content #journal-peer-review {
   color: #1f2d3d;
+}
+.page__content #journal-peer-review {
+  font-size: 1.32em;
 }
 .peer-review-metrics {
   font-weight: 700;
-  color: #526174;
+}
+.peer-review-rank {
+  color: #0366d6;
+  white-space: nowrap;
 }
 .paper-box-text .title {
   text-decoration: none;
@@ -644,6 +655,10 @@ body.protected-image-open {
 
   .page__content h1::after {
     display: none;
+  }
+
+  .page__content #journal-peer-review {
+    font-size: 1.22em;
   }
 }
 </style>
@@ -959,9 +974,9 @@ body.protected-image-open {
 
 # 📋 Academic Service {#academic-service}
 
-## Journal Peer Review
+## Journal Peer Review {#journal-peer-review}
 
 <p>
   <span class="peer-review-title">Low-carbon Materials and Green Construction</span>
-  <span class="peer-review-metrics">(ESCI, IF=4.0, JCR Q1)</span>
+  <span class="peer-review-metrics">(ESCI, IF=4.0, <span class="peer-review-rank">JCR Q1</span>)</span>
 </p>
