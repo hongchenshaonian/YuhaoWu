@@ -372,10 +372,17 @@ body.protected-image-open {
   padding-right: 0;
   box-sizing: border-box;
 }
-.paper-box-text .title {
+.paper-box-text .title,
+.peer-review-title {
   font-weight: 600;
   font-size: 1.06em;
   color: #1f2d3d;
+}
+.peer-review-metrics {
+  font-weight: 700;
+  color: #526174;
+}
+.paper-box-text .title {
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -954,4 +961,7 @@ body.protected-image-open {
 
 ## Journal Peer Review
 
-***Low-carbon Materials and Green Construction*** (ESCI, IF=4.0, JCR Q1)
+<p>
+  <span class="peer-review-title">Low-carbon Materials and Green Construction</span>
+  <span class="peer-review-metrics">(ESCI, IF=4.0, JCR Q1)</span>
+</p>
