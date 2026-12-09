@@ -954,4 +954,4 @@ body.protected-image-open {
 
 ## Journal Peer Review
 
-<strong>[</strong><a href="https://link.springer.com/journal/44242">Low-carbon Materials and Green Construction</a><strong>]</strong> (ESCI, IF=4.0, JCR Q1)
+***Low-carbon Materials and Green Construction*** (ESCI, IF=4.0, JCR Q1)
