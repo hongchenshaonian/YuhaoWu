@@ -174,12 +174,14 @@
 
 .greedy-nav {
   position: relative;
-  min-width: 250px;
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, max-content) minmax(0, 1fr);
+  align-items: start;
+  column-gap: 0.75rem;
   background: $background-color;
 
   a {
     display: block;
-    margin: 0 1rem;
     padding: 0.5rem 0;
     color: $masthead-link-color;
     text-decoration: none;
@@ -201,51 +203,44 @@
     cursor: pointer;
   }
 
+  .masthead__home-link {
+    justify-self: start;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
   .visible-links {
-    display: table;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    row-gap: 0.35rem;
+    column-gap: clamp(0.5rem, calc(0.5rem + (100vw - 1280px) / 8), 1.7rem);
+  }
 
-    li {
-      display: table-cell;
-      vertical-align: middle;
+  .masthead__home-link,
+  .visible-links a {
+    position: relative;
 
-      &:first-child {
-        font-weight: bold;
-
-        a {
-          margin-left: 0;
-        }
-      }
-
-      &:last-child {
-        a {
-          margin-right: 0;
-        }
-      }
+    &:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 4px;
+      background: mix(#fff, $primary-color, 50%);
+      width: 100%;
+      -webkit-transition: $global-transition;
+      transition: $global-transition;
+      -webkit-transform: scaleX(0);
+          -ms-transform: scaleX(0);
+              transform: scaleX(0); /* hide*/
     }
 
-    a {
-      position: relative;
-
-      &:before {
-        content: "";
-        position: absolute;
-        left: 0;
-        bottom: 0;
-        height: 4px;
-        background: mix(#fff, $primary-color, 50%);
-        width: 100%;
-        -webkit-transition: $global-transition;
-        transition: $global-transition;
-        -webkit-transform: scaleX(0);
-            -ms-transform: scaleX(0);
-                transform: scaleX(0); /* hide*/
-      }
-
-      &:hover:before {
-        -webkit-transform: scaleX(1);
-            -ms-transform: scaleX(1);
-                transform: scaleX(1); /* reveal*/
-      }
+    &:hover:before {
+      -webkit-transform: scaleX(1);
+          -ms-transform: scaleX(1);
+              transform: scaleX(1); /* reveal*/
     }
   }
 
