@@ -174,10 +174,6 @@
 
 .greedy-nav {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(max-content, 1fr) minmax(0, max-content) minmax(0, 1fr);
-  align-items: start;
-  column-gap: 0.75rem;
   background: $background-color;
 
   a {
@@ -203,12 +199,6 @@
     cursor: pointer;
   }
 
-  .masthead__home-link {
-    justify-self: start;
-    font-weight: 700;
-    white-space: nowrap;
-  }
-
   .visible-links {
     display: flex;
     flex-wrap: wrap;
@@ -218,7 +208,6 @@
     column-gap: clamp(0.5rem, calc(0.5rem + (100vw - 1280px) / 8), 1.7rem);
   }
 
-  .masthead__home-link,
   .visible-links a {
     position: relative;
 
