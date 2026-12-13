@@ -779,9 +779,9 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">Carbonated steel slag-phosphogypsum-GGBS cementitious material and preparation method thereof</div>
+    <div class="title">Carbonated steel slag–phosphogypsum–GGBS cementitious material and preparation method thereof</div>
     <div class="authors"><strong>Y. Wu</strong>, X. Qin, Z. Liu, R. Luo, S. Zhu, J. Liu, H. Liu, B. Hu, H. Xia, Z. Chen, F. Cao</div>
-    <div class="venue"><em><strong>CN122897616A</strong>, 2026</em></div>
+    <div class="venue"><em><strong>CN122897616A</strong>, 2026</em> <a class="article-link" href="https://patents.google.com/patent/CN122897616A/en" target="_blank" rel="noopener noreferrer">[Google Patents]</a></div>
     <p class="desc">China Invention Patent. Status: Published.</p>
   </div>
 </div>
@@ -792,9 +792,9 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">Full solid waste water-hardening cementitious material based on phosphogypsum and its preparation method and application</div>
+    <div class="title">Phosphogypsum-based all-solid-waste hydraulic cementitious material and its preparation method and application</div>
     <div class="authors">X. Wang, X. Qin, Z. Zheng, <strong>Y. Wu</strong>, X. Li, Z. Liu, B. Hu, J. Liu, S. Zhu</div>
-    <div class="venue"><em><strong>CN120590137A</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN120590137A/en?oq=CN120590137A" target="_blank" rel="noopener noreferrer">[Patent Link]</a></div>
+    <div class="venue"><em><strong>CN120590137A</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN120590137A/en" target="_blank" rel="noopener noreferrer">[Google Patents]</a></div>
     <p class="desc">China Invention Patent. Status: Published.</p>
   </div>
 </div>
@@ -805,9 +805,9 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">Full depth phosphogypsum based multi-source solid-waste composite roadbed and pavement structure</div>
+    <div class="title">Full-depth phosphogypsum-based multi-source solid waste composite subgrade and pavement structure</div>
     <div class="authors">X. Qin, R. Luo, Z. Liu, S. Zhu, Z. Zhang, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
-    <div class="venue"><em><strong>CN122899098A</strong>, 2026</em></div>
+    <div class="venue"><em><strong>CN122899098A</strong>, 2026</em> <a class="article-link" href="https://patents.google.com/patent/CN122899098A/en" target="_blank" rel="noopener noreferrer">[Google Patents]</a></div>
     <p class="desc">China Invention Patent. Status: Published.</p>
   </div>
 </div>
@@ -818,9 +818,9 @@ body.protected-image-open {
   </div>
   <div class='paper-box-text'>
     <span class="patent-inline-badge">Invention Patent</span>
-    <div class="title">CO<sub>2</sub>-mineralized reinforced phosphogypsum-slag-steel slag cementing material and preparation method thereof</div>
+    <div class="title">Phosphogypsum–blast furnace slag–steel slag cementitious material enhanced by CO₂ mineralization and preparation method thereof</div>
     <div class="authors">X. Qin, Z. Liu, J. Zhang, S. Zhu, J. Liu, B. Hu, H. Liu, <strong>Y. Wu</strong>, F. Cao</div>
-    <div class="venue"><em><strong>CN122748948A</strong>, 2026</em></div>
+    <div class="venue"><em><strong>CN122748948A</strong>, 2026</em> <a class="article-link" href="https://patents.google.com/patent/CN122748948A/en" target="_blank" rel="noopener noreferrer">[Google Patents]</a></div>
     <p class="desc">China Invention Patent. Status: Published.</p>
   </div>
 </div>
@@ -833,7 +833,7 @@ body.protected-image-open {
     <span class="patent-inline-badge">Utility model Patent</span>
     <div class="title">Venetian blind and adjusting mechanism</div>
     <div class="authors">H. Chen, Z. Li, <strong>Y. Wu</strong>, J. Han, Z. Tang, Y. Wang, C. Li</div>
-    <div class="venue"><em><strong>CN223190347U</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN223190347U/en?oq=CN223190347U" target="_blank" rel="noopener noreferrer">[Patent Link]</a></div>
+    <div class="venue"><em><strong>CN223190347U</strong>, 2025</em> <a class="article-link" href="https://patents.google.com/patent/CN223190347U/en" target="_blank" rel="noopener noreferrer">[Google Patents]</a></div>
     <p class="desc">China Utility model Patent. Status: Granted.</p>
   </div>
 </div>
