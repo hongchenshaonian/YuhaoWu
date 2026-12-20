@@ -938,6 +938,12 @@ body.protected-image-open {
 
 <div class="awards-list">
   <div class="award-row">
+    <div class="award-year">2026</div>
+    <div class="award-title">The 5th China Postgraduate &ldquo;Dual Carbon&rdquo; Innovation and Creativity Competition</div>
+    <div class="award-result">Third Prize</div>
+  </div>
+
+  <div class="award-row">
     <div class="award-year">2025</div>
     <div class="award-title">Academic merit scholarship, Wuhan Polytechnic University</div>
     <div class="award-result">Third Class</div>
